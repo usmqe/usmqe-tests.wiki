@@ -3,6 +3,10 @@ QE has not write permission to all Tendrl repositories, see [Jeff's answer](http
 ## API change
   - [Add a monitoring provisioning flow](https://github.com/Tendrl/specifications/pull/20)
   - [Specification for exposing apis to access time-series data](https://github.com/Tendrl/specifications/pull/63)
+  - [Import cluster workflow](https://github.com/Tendrl/specifications/issues/54)
+
+## UI change
+  - [Specification: import cluster workflow using UI](https://github.com/Tendrl/specifications/pull/64)
 
 ## Cooperation with devels
   - [Specification: Centos CI utilization](https://github.com/Tendrl/specifications/pull/61)
