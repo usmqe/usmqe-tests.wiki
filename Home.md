@@ -11,3 +11,8 @@ QE has not write permission to all Tendrl repositories, see [Jeff's answer](http
 ## Cooperation with devels
   - [Specification: Centos CI utilization](https://github.com/Tendrl/specifications/pull/61)
   - [CentOS CI Pipeline](https://github.com/Tendrl/specifications/issues/53)
+
+## Blockers
+
+  - https://github.com/Tendrl/tendrl-api/issues/31
+  - https://github.com/Tendrl/tendrl_frontend/issues/79
