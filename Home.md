@@ -16,3 +16,4 @@ QE has not write permission to all Tendrl repositories, see [Jeff's answer](http
 
   - https://github.com/Tendrl/tendrl-api/issues/31
   - https://github.com/Tendrl/tendrl_frontend/issues/79
+  - https://github.com/Tendrl/tendrl-api/issues/24 (not blocker for testing but blocker for DoD)
