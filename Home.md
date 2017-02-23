@@ -23,10 +23,10 @@ QE has not write permission to all Tendrl repositories, see [Jeff's answer](http
   - ~~https://github.com/Tendrl/gluster-integration/issues/133~~
   - ~~https://github.com/Tendrl/dashboard/issues/117~~
   - ~~https://github.com/Tendrl/api/issues/68~~
-  - https://github.com/Tendrl/node-agent/issues/224
   - https://github.com/Tendrl/documentation/issues/76
   - https://github.com/Tendrl/api/issues/82
   - https://github.com/Tendrl/ceph-integration/issues/112
+  - https://github.com/Tendrl/node-agent/issues/224
 
 ## High priority issues
 
