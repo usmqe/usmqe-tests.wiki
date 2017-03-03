@@ -30,6 +30,7 @@ QE has not write permission to all Tendrl repositories, see [Jeff's answer](http
   - ~~https://github.com/Tendrl/ceph-integration/issues/112~~
   - https://github.com/Tendrl/api/issues/86
   - https://github.com/Tendrl/dashboard/issues/176
+  - https://github.com/Tendrl/api/issues/91
 
 ## High priority issues
 
