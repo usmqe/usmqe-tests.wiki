@@ -39,3 +39,4 @@ QE has not write permission to all Tendrl repositories, see [Jeff's answer](http
   - https://github.com/Tendrl/dashboard/issues/141
   - https://github.com/Tendrl/gluster-integration/issues/151
   - https://github.com/Tendrl/ceph-integration/issues/140
+  - https://github.com/Tendrl/ceph-integration/issues/143
