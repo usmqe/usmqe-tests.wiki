@@ -29,10 +29,11 @@ QE has not write permission to all Tendrl repositories, see [Jeff's answer](http
   - ~~https://github.com/Tendrl/performance-monitoring/issues/58~~
   - ~~https://github.com/Tendrl/ceph-integration/issues/112~~
   - https://github.com/Tendrl/api/issues/86
-  - https://github.com/Tendrl/dashboard/issues/176
+  - ~~https://github.com/Tendrl/dashboard/issues/176~~
   - https://github.com/Tendrl/api/issues/91
   - https://github.com/Tendrl/node-agent/issues/237 (packaging)
   - https://github.com/Tendrl/node-agent/issues/238
+  - https://github.com/Tendrl/api/issues/94
 
 ## High priority issues
 
