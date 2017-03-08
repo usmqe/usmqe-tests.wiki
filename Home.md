@@ -34,7 +34,7 @@ QE has not write permission to all Tendrl repositories, see [Jeff's answer](http
   - ~~https://github.com/Tendrl/node-agent/issues/237~~
   - ~~https://github.com/Tendrl/node-agent/issues/238~~
   - https://github.com/Tendrl/api/issues/94
-  - https://github.com/Tendrl/ceph-integration/issues/143
+  - https://github.com/Tendrl/ceph-integration/issues/143 - blocker for ceph osd machines
 
 ## High priority issues
 
@@ -43,5 +43,4 @@ QE has not write permission to all Tendrl repositories, see [Jeff's answer](http
   - https://github.com/Tendrl/dashboard/issues/141
   - https://github.com/Tendrl/gluster-integration/issues/151
   - https://github.com/Tendrl/ceph-integration/issues/140
-  - https://github.com/Tendrl/ceph-integration/issues/143
   - https://github.com/Tendrl/performance-monitoring/issues/66 - proposed patch https://github.com/Tendrl/performance-monitoring/pull/67
