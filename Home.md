@@ -52,3 +52,6 @@ QE has not write permission to all Tendrl repositories, see [Jeff's answer](http
   - https://github.com/Tendrl/ceph-integration/issues/140
   - ~~https://github.com/Tendrl/performance-monitoring/issues/66~~
   - ~~https://github.com/Tendrl/node-agent/issues/297~~
+
+## Important issues in related projects
+  - https://github.com/coreos/etcd/issues/7588
