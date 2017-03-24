@@ -45,13 +45,15 @@ QE has not write permission to all Tendrl repositories, see [Jeff's answer](http
 
 ## High priority issues
 
-  - https://github.com/Tendrl/api/issues/33
-  - https://github.com/Tendrl/api/issues/78
-  - https://github.com/Tendrl/dashboard/issues/141
   - ~~https://github.com/Tendrl/gluster-integration/issues/151~~
-  - https://github.com/Tendrl/ceph-integration/issues/140
   - ~~https://github.com/Tendrl/performance-monitoring/issues/66~~
   - ~~https://github.com/Tendrl/node-agent/issues/297~~
+  - https://github.com/Tendrl/api/issues/33
+  - https://github.com/Tendrl/api/issues/78
+  - https://github.com/Tendrl/ceph-integration/issues/140
+  - https://github.com/Tendrl/dashboard/issues/141
+
+  - https://github.com/Tendrl/alerting/issues/45
 
 ## Important issues in related projects
   - https://github.com/coreos/etcd/issues/7588 waiting for newer etcd in CentOS
