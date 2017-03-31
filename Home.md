@@ -56,6 +56,12 @@ QE has not write permission to all Tendrl repositories, see [Jeff's answer](http
   - https://github.com/Tendrl/alerting/issues/45
   - https://github.com/Tendrl/api/issues/115
 
+## Issues which should be reopened
+
+Either by mistake or insufficient fix, those closed issues are still valid and should be opened again.
+
+  - https://github.com/Tendrl/api/issues/33
+
 ## Important issues in related projects
   - https://github.com/coreos/etcd/issues/7588 waiting for newer etcd in CentOS
   - https://github.com/ceph/ceph-ansible/issues/1403 DM Multipath devices incorrectly considered as empty and available for OSD creation
