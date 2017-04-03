@@ -60,7 +60,7 @@ QE has not write permission to all Tendrl repositories, see [Jeff's answer](http
 
 Either by mistake or insufficient fix, those closed issues are still valid and should be opened again.
 
-  - https://github.com/Tendrl/api/issues/33
+  - ~~https://github.com/Tendrl/api/issues/33~~
 
 ## Important issues in related projects
   - https://github.com/coreos/etcd/issues/7588 waiting for newer etcd in CentOS
