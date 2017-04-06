@@ -60,6 +60,7 @@ QE has not write permission to all Tendrl repositories, see [Jeff's answer](http
   - https://github.com/Tendrl/performance-monitoring/issues/96
   - https://github.com/Tendrl/api/issues/135
   - https://github.com/Tendrl/dashboard/issues/229
+  - https://github.com/Tendrl/api/issues/138
 
 ## Issues which should be reopened
 
