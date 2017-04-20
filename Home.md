@@ -43,7 +43,7 @@ QE has not write permission to all Tendrl repositories, see [Jeff's answer](http
   - ~~https://github.com/Tendrl/api/issues/94 ceph cluster only~~
   - ~~https://github.com/Tendrl/dashboard/issues/222~~ - blocker for UI testing of storage nodes(we can test login 
 page only)
-  - https://github.com/Tendrl/api/issues/91
+  - ~~https://github.com/Tendrl/api/issues/91~~
 
 
 ## High priority issues
