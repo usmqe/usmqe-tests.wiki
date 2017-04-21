@@ -56,13 +56,13 @@ page only)
   - https://github.com/Tendrl/api/issues/78
   - https://github.com/Tendrl/ceph-integration/issues/140
   - https://github.com/Tendrl/dashboard/issues/141
-  - https://github.com/Tendrl/alerting/issues/45
+  - ~~https://github.com/Tendrl/alerting/issues/45~~
   - https://github.com/Tendrl/api/issues/115
   - https://github.com/Tendrl/node-agent/issues/369
   - https://github.com/Tendrl/performance-monitoring/issues/96
   - https://github.com/Tendrl/api/issues/135
-  - https://github.com/Tendrl/dashboard/issues/229
-  - https://github.com/Tendrl/api/issues/138
+  - ~~https://github.com/Tendrl/dashboard/issues/229~~
+  - ~~https://github.com/Tendrl/api/issues/138~~
 
 ## Issues which should be reopened
 
