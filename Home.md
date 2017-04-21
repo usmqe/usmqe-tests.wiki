@@ -65,6 +65,7 @@ page only)
   - ~~https://github.com/Tendrl/api/issues/138~~
   - https://github.com/Tendrl/commons/issues/411
   - https://github.com/Tendrl/api/issues/152
+  - https://github.com/Tendrl/api/issues/154
 
 ## Issues which should be reopened
 
