@@ -72,6 +72,7 @@ page only)
 Issues listed here don't block testing, but QE team thinks we should not release Tendrl with these issues unfixed.
 
  - https://github.com/Tendrl/api/issues/81
+ - https://github.com/Tendrl/api/issues/117
 
 ## Issues which should be reopened
 
