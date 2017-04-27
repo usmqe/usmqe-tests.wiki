@@ -66,6 +66,7 @@ page only)
   - https://github.com/Tendrl/commons/issues/411
   - https://github.com/Tendrl/api/issues/152
   - https://github.com/Tendrl/api/issues/154
+  - https://github.com/Tendrl/node-agent/issues/403
 
 ## Proposed Release Blockers
 
@@ -73,6 +74,7 @@ Issues listed here don't block testing, but QE team thinks we should not release
 
  - https://github.com/Tendrl/api/issues/81
  - https://github.com/Tendrl/api/issues/117
+ - https://github.com/Tendrl/node-agent/issues/403
 
 ## Issues which should be reopened
 
