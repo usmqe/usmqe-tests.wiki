@@ -45,7 +45,7 @@ QE has not write permission to all Tendrl repositories, see [Jeff's answer](http
 page only)
   - ~~https://github.com/Tendrl/api/issues/91~~
   - https://github.com/Tendrl/node-agent/issues/392 (blocks negative testcase for importing cluster and utilization charts in dashboard)
-  - https://github.com/Tendrl/api/issues/163
+  - https://github.com/Tendrl/api/issues/163 (blocking UI and for ceph cluster only)
 
 
 ## High priority issues
