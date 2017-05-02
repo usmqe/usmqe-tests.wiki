@@ -66,7 +66,7 @@ page only)
   - https://github.com/Tendrl/api/issues/115
   - https://github.com/Tendrl/node-agent/issues/369
   - https://github.com/Tendrl/api/issues/135
-  - https://github.com/Tendrl/commons/issues/411
+  - https://github.com/Tendrl/commons/issues/411 (fbalak - I will test it before removing from this page, it needs a few days)
   - https://github.com/Tendrl/api/issues/152
   - https://github.com/Tendrl/api/issues/154
   - https://github.com/Tendrl/node-agent/issues/403
@@ -86,5 +86,5 @@ Either by mistake or insufficient fix, those closed issues are still valid and s
   - ~~https://github.com/Tendrl/api/issues/33~~
 
 ## Important issues in related projects
-  - https://github.com/coreos/etcd/issues/7588 waiting for newer etcd in CentOS
+  - ~~https://github.com/coreos/etcd/issues/7588~~ waiting for newer etcd in CentOS
   - https://github.com/ceph/ceph-ansible/issues/1403 DM Multipath devices incorrectly considered as empty and available for OSD creation
