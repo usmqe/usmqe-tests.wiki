@@ -87,6 +87,7 @@ Issues listed here don't block testing, but QE team thinks we should not release
 Either by mistake or insufficient fix, those closed issues are still valid and should be opened again.
 
   - ~~https://github.com/Tendrl/api/issues/33~~
+  - https://github.com/Tendrl/node-agent/issues/409
 
 ## Important issues in related projects
   - ~~https://github.com/coreos/etcd/issues/7588~~ waiting for newer etcd in CentOS
