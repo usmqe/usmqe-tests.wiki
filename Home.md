@@ -47,8 +47,8 @@ page only)
   - ~~https://github.com/Tendrl/node-agent/issues/406~~
   - ~~https://github.com/Tendrl/dashboard/issues/312~~
   - ~~https://github.com/Tendrl/api/issues/163 (blocking UI and for ceph cluster only)~~
+  - ~~https://github.com/Tendrl/node-agent/issues/409~~
   - https://github.com/Tendrl/node-agent/issues/392 (blocks negative testcase for importing cluster and utilization charts in dashboard)
-  - https://github.com/Tendrl/node-agent/issues/409
 
 
 ## High priority issues
@@ -87,7 +87,7 @@ Issues listed here don't block testing, but QE team thinks we should not release
 Either by mistake or insufficient fix, those closed issues are still valid and should be opened again.
 
   - ~~https://github.com/Tendrl/api/issues/33~~
-  - https://github.com/Tendrl/node-agent/issues/409
+  - ~~https://github.com/Tendrl/node-agent/issues/409~~
 
 ## Important issues in related projects
   - ~~https://github.com/coreos/etcd/issues/7588~~ waiting for newer etcd in CentOS
