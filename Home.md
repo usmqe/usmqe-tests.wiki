@@ -93,7 +93,7 @@ Either by mistake or insufficient fix, those closed issues are still valid and s
 
   - ~~https://github.com/Tendrl/api/issues/33~~
   - ~~https://github.com/Tendrl/node-agent/issues/409~~
-  - https://github.com/Tendrl/node-agent/issues/88
+  - ~~https://github.com/Tendrl/node-agent/issues/88~~
 
 ## Important issues in related projects
   - ~~https://github.com/coreos/etcd/issues/7588~~ waiting for newer etcd in CentOS
