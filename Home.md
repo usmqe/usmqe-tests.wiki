@@ -65,6 +65,9 @@ page only)
   - ~~https://github.com/Tendrl/performance-monitoring/issues/96~~
   - ~~https://github.com/Tendrl/dashboard/issues/229~~
   - ~~https://github.com/Tendrl/api/issues/138~~
+  - ~~https://github.com/Tendrl/commons/issues/436~~
+  - ~~https://github.com/Tendrl/node-agent/issues/373~~
+  - ~~https://github.com/Tendrl/node-agent/issues/400~~
   - https://github.com/Tendrl/ceph-integration/issues/140
   - https://github.com/Tendrl/dashboard/issues/141
   - https://github.com/Tendrl/api/issues/115
@@ -75,9 +78,6 @@ page only)
   - https://github.com/Tendrl/api/issues/154
   - https://github.com/Tendrl/node-agent/issues/403
   - https://github.com/Tendrl/api/issues/159
-  - https://github.com/Tendrl/commons/issues/436
-  - https://github.com/Tendrl/node-agent/issues/373
-  - https://github.com/Tendrl/node-agent/issues/400
 
 ## Proposed Release Blockers
 
