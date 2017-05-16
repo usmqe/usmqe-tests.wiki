@@ -78,6 +78,7 @@ page only)
   - https://github.com/Tendrl/api/issues/154
   - https://github.com/Tendrl/node-agent/issues/403
   - https://github.com/Tendrl/api/issues/159
+  - https://github.com/Tendrl/node-agent/issues/431
 
 ## Proposed Release Blockers
 
