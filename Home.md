@@ -55,6 +55,7 @@ page only)
   - https://github.com/Tendrl/api/issues/159
   - https://github.com/Tendrl/dashboard/issues/353
   - https://github.com/Tendrl/node-agent/issues/452
+  - https://github.com/Tendrl/node-agent/issues/453
 
 
 ## High priority issues
