@@ -53,6 +53,7 @@ page only)
   - ~~https://github.com/Tendrl/node-agent/issues/435~~
   - https://github.com/Tendrl/node-agent/issues/392 (blocks negative testcase for importing cluster and utilization charts in dashboard)
   - https://github.com/Tendrl/api/issues/159
+  - https://github.com/Tendrl/dashboard/issues/353
 
 
 ## High priority issues
