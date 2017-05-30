@@ -53,12 +53,12 @@ page only)
   - ~~https://github.com/Tendrl/node-agent/issues/435~~
   - ~~https://github.com/Tendrl/dashboard/issues/353~~
   - ~~https://github.com/Tendrl/node-agent/issues/453~~
+  - ~~https://github.com/Tendrl/dashboard/issues/361 - blocks testing charts~~
+  - ~~https://github.com/Tendrl/ceph-integration/issues/245 - blocks ceph cluster creation~~
   - https://github.com/Tendrl/node-agent/issues/392 (blocks negative testcase for importing cluster and utilization charts in dashboard)
   - https://github.com/Tendrl/api/issues/159
   - https://github.com/Tendrl/node-agent/issues/452
   - https://github.com/Tendrl/dashboard/issues/335 - blocks us to import Ceph cluster from UI
-  - https://github.com/Tendrl/dashboard/issues/361 - blocks testing charts
-  - https://github.com/Tendrl/ceph-integration/issues/245 - blocks ceph cluster creation
 
 
 
