@@ -95,6 +95,7 @@ Issues listed here don't block testing, but QE team thinks we should not release
  - https://github.com/Tendrl/api/issues/117
  - https://github.com/Tendrl/node-agent/issues/403
  - https://github.com/Tendrl/node-agent/issues/422
+ - https://github.com/Tendrl/api/issues/220
 
 ## Issues which should be reopened
 
