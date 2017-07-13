@@ -77,16 +77,16 @@ page only)
   - ~~https://github.com/Tendrl/commons/issues/436~~
   - ~~https://github.com/Tendrl/node-agent/issues/373~~
   - ~~https://github.com/Tendrl/node-agent/issues/400~~
+  - ~~https://github.com/Tendrl/node-agent/issues/369~~
+  - ~~https://github.com/Tendrl/dashboard/issues/141~~
+  - ~~https://github.com/Tendrl/commons/issues/411~~
+  - ~~https://github.com/Tendrl/api/issues/152~~
+  - ~~https://github.com/Tendrl/node-agent/issues/403~~
+  - ~~https://github.com/Tendrl/node-agent/issues/431~~
   - https://github.com/Tendrl/ceph-integration/issues/140
-  - https://github.com/Tendrl/dashboard/issues/141
   - https://github.com/Tendrl/api/issues/115
-  - https://github.com/Tendrl/node-agent/issues/369
   - https://github.com/Tendrl/api/issues/135
-  - https://github.com/Tendrl/commons/issues/411 (fbalak - I will test it before removing from this page, it needs a few days)
-  - https://github.com/Tendrl/api/issues/152
   - https://github.com/Tendrl/api/issues/154
-  - https://github.com/Tendrl/node-agent/issues/403
-  - https://github.com/Tendrl/node-agent/issues/431
 
 ## Proposed Release Blockers
 
